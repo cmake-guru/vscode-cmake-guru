@@ -18,10 +18,35 @@
   "categories": [
     "Programming Languages"
   ],
-  "activationEvents": [],
+  "activationEvents": [
+    "onLanguage:cmake"
+  ],
   "main": "./dist/extension.js",
   "contributes": {
-    "commands": []
+    "languages": [
+      {
+        "id": "cmake",
+        "aliases": [
+          "CMake"
+        ],
+        "extensions": [
+          ".cmake"
+        ],
+        "filenames": [
+          "CMakeLists.txt"
+        ]
+      }
+    ],
+    "configuration": {
+      "title": "CMake Guru",
+      "properties": {
+        "cmakeGuru.serverPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the CMake Guru language server executable."
+        }
+      }
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run package",
