@@ -3,7 +3,9 @@
   "displayName": "Cmake Guru",
   "description": "CMake language suppport for Visual Studio Code",
   "version": "0.1.0",
+  "icon": "./assets/logo.png",
   "publisher": "AmrDeveloper",
+  "type": "commonjs",
   "repository": {
     "url": "https://github.com/cmake-guru/vscode-cmake-gurus.git",
     "type": "git"
@@ -13,7 +15,7 @@
     "rust"
   ],
   "engines": {
-    "vscode": "^1.93.0"
+    "vscode": "^1.145.0"
   },
   "categories": [
     "Programming Languages"
@@ -71,7 +73,7 @@
     "esbuild": "^0.28.1",
     "eslint": "^10.5.0",
     "npm-run-all": "^4.1.5",
-    "typescript": "^7.0.2",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.1"
   },
   "overrides": {
