@@ -18,7 +18,8 @@
     "vscode": "^1.145.0"
   },
   "categories": [
-    "Programming Languages"
+    "Programming Languages",
+    "Linters"
   ],
   "activationEvents": [
     "onLanguage:cmake"

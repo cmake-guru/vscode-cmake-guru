@@ -1,8 +1,3 @@
-import {
-    ExtensionContext,
-    window
-} from "vscode";
-
 import * as lc from "vscode-languageclient/node";
 import * as vscode from "vscode";
 
@@ -26,8 +21,8 @@ async function getServer(): Promise<string | undefined> {
     return undefined;
 }
 
-export async function activate(context: ExtensionContext) {
-    const outputChannel = window.createOutputChannel(
+export async function activate(context: vscode.ExtensionContext) {
+    const outputChannel = vscode.window.createOutputChannel(
         "CMake Guru LSP",
         { log: true }
     );
