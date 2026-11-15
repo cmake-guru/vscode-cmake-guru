@@ -42,7 +42,7 @@
     "configuration": {
       "title": "CMake Guru",
       "properties": {
-        "cmakeGuru.serverPath": {
+        "cmake-guru.server.path": {
           "type": "string",
           "default": "",
           "description": "Path to the CMake Guru language server executable."
