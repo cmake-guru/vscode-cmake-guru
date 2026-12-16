@@ -47,6 +47,11 @@
           "type": "string",
           "default": "",
           "description": "Path to the CMake Guru language server executable."
+        },
+        "cmakeGuru.enableLinting": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable linting for CMake files."
         }
       }
     }

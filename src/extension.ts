@@ -34,8 +34,13 @@ export async function activate(context: vscode.ExtensionContext) {
 
     const newEnv = { ...process.env };
 
+    const config = vscode.workspace.getConfiguration("cmake-guru");
+    const enableLinter = config.get<boolean>("enableLinting");
     const run: lc.Executable = {
         command: serverPath,
+        args: [
+            ...(enableLinter ? ["--enable-linter"] : []),
+        ],
         options: { env: newEnv },
     };
 
