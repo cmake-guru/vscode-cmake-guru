@@ -1,6 +1,6 @@
 {
-  "name": "cmake-guru",
-  "displayName": "Cmake Guru",
+  "name": "cmake-guru-toolchain",
+  "displayName": "Cmake Guru toolchain",
   "description": "CMake language suppport for Visual Studio Code",
   "version": "0.1.0",
   "icon": "./assets/logo.png",
