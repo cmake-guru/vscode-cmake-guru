@@ -2,12 +2,12 @@
   "name": "cmake-guru-toolchain",
   "displayName": "Cmake Guru toolchain",
   "description": "CMake language suppport for Visual Studio Code",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "icon": "./assets/logo.png",
   "publisher": "AmrDeveloper",
   "type": "commonjs",
   "repository": {
-    "url": "https://github.com/cmake-guru/vscode-cmake-gurus.git",
+    "url": "https://github.com/cmake-guru/vscode-cmake-guru",
     "type": "git"
   },
   "license": "MIT",
@@ -15,7 +15,7 @@
     "rust"
   ],
   "engines": {
-    "vscode": "^1.145.0"
+    "vscode": "^1.144.0"
   },
   "categories": [
     "Programming Languages",
@@ -70,10 +70,16 @@
     "lint": "eslint src",
     "test": "vscode-test"
   },
+  "files": [
+    "dist/**",
+    "assets/**",
+    "README.md",
+    "LICENSE"
+  ],
   "devDependencies": {
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.6",
-    "@types/vscode": "^1.145.0",
+    "@types/vscode": "^1.144.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.0.0",
     "esbuild": "^0.28.1",
